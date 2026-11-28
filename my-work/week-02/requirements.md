@@ -35,16 +35,15 @@ understand it.
 
 ## 3. The requirements
 
-Four sentences, in your own words. Each one should say what is not allowed and to
-whom.
+1. Atrium's session cookie must be marked HttpOnly and SameSite, and the session secret must not be written into the source code (it is currently in src/config/session.js), so that nobody can sign in as a colleague without that colleague's password.
+2. A signed-in member may change only their own email, department and bio. Saving the form on /profile must never change another colleague's record, whatever values the form sends.
+3. Only colleagues with the admin role may see the staff account list, whether through the Administration page (/admin/users) or the data address behind it (/api/admin/users). A member who asks for either must be refused and shown no account details.
+4. When a colleague's account is removed from the users table, their existing session must stop working: their next request to any page must send them to /login.
 
-1.
-2.
-3.
-4.
+**Which of these did you write yourself, and which started as a draft from your assistant?
+** All four started as drafts from Claude, based on the assets I chose. I reworded them, and I rejected the first draft of number 1 and replaced it (see section 4).
 
-**Which of these did you write yourself, and which started as a draft from your
-assistant?** Say plainly. Both are fine.
+
 
 ## 4. One I rejected or rewrote
 
