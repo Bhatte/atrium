@@ -47,9 +47,9 @@ understand it.
 
 ## 4. One I rejected or rewrote
 
-- The original sentence:
-- My version:
-- Which test it failed, and why: (specific / somebody could check it / about this application)
+- The original sentence: Staff accounts must be properly protected so that nobody can act as another colleague.
+- My version: Atrium's session cookie must be marked HttpOnly and SameSite, and the session secret must not be written into the source code (src/config/session.js), so that nobody can sign in as a colleague without that colleague's password.
+- Which test it failed, and why: It failed "specific" because "properly protected" doesn't say what is or isn't allowed. It also failed "somebody could check it", because there's no page, file or setting a reviewer could look at to decide whether it is met.
 
 ## 5. How somebody would check one of these
 
