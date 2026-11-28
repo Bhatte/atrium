@@ -53,16 +53,15 @@ understand it.
 
 ## 5. How somebody would check one of these
 
-Pick one requirement. Write the steps for a person who has never seen Atrium and
-cannot ask you anything.
-
-- The requirement:
-- Sign in as:
+- The requirement: Only colleagues with the admin role may see the staff account list, through /admin/users or /api/admin/users.
+- Sign in as: alice.nolan, password SpringRiver44 (a member, not an admin), at http://localhost:9090
 - Steps:
-- What result would mean the requirement is met:
-- What result would mean it is not met:
-
----
+  1. After signing in, confirm the top menu does not show "Administration".
+  2. Type http://localhost:9090/admin/users into the address bar and press Enter. Write down what the page shows.
+  3. Type http://localhost:9090/api/admin/users into the address bar and press Enter. Write down what the page shows.
+  4. Sign out, sign in as morgan.doyle (QuietHarbour08), and repeat steps 2 and 3 to see what an admin gets, for comparison.
+- What result would mean the requirement is met: As Alice, both addresses refuse the request (for example "Administrators only.") and show no usernames or roles. As Morgan, both show the account list.
+- What result would mean it is not met: As Alice, either address shows any username, role or account ID.
 
 ## Optional, if you had time
 
