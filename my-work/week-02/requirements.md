@@ -1,7 +1,7 @@
 # Week 2 security requirements
 
-Your name:
-Date:
+Your name:Salman	
+Date:28 Nov 2026
 
 Fill this in as you work, rather than at the end. Where you are unsure, write
 that you are unsure and say why. A sentence you can support is worth more than a
@@ -11,12 +11,14 @@ confident one you cannot.
 
 ## 1. What this application is
 
-Three or four sentences, in your own words, describing what Atrium does and who
-uses it.
-
-**Where the assistant's explanation did not match the application.** Anything you
-checked and found different, however small. Write "nothing found" if that is the
-honest answer.
+Atrium is a small internal staff portal where signed-in employees can look up
+colleagues, read shared documents such as the expense claim form and supplier
+register, and update their own profile details. It stores two kinds of data:
+staff accounts (name, username, email, department, role, a short bio and a
+hashed password) and shared documents, each owned by a member of staff. There
+are two account types: ordinary members such as Alice and Bob, and
+administrators such as Morgan, who also see a page listing every staff account.
+Anyone who is not signed in only sees the login page.
 
 ## 2. What is worth protecting
 
