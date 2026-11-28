@@ -28,10 +28,10 @@ understand it.
 
 | Asset | What it costs if this goes wrong |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Staff sign-in accounts (users table, /login) | If someone else can sign in as Bob Keane, everything they do in Atrium looks like Bob did it: reading Finance documents, changing his profile. Nobody can tell afterwards that it wasn't him. |
+| Staff contact details on profiles (/profile, shown in the Directory) | If Bob's email is changed to an outside address, colleagues who look him up will send purchase orders and expense queries to a stranger, and Finance won't know those messages never reached him. |
+| Administrator access and the staff account list (/admin/users, role column) | If an ordinary member can see every username and role, they know exactly which account has admin access and is worth going after. If a member can make themselves an admin, they control every staff account. |
+| Supplier register (/resources/2) | A former employee whose account was never removed could still read every approved supplier, contract end date and named contact, and pass it to a competing supplier before a renewal. |
 
 ## 3. The requirements
 
